@@ -1,7 +1,7 @@
 # Previsão de vendas no varejo farmacêutico
 
-[![testes](https://github.com/IgorBusnardo/PMC_Previsao_varejo/actions/workflows/testes.yml/badge.svg)](https://github.com/IgorBusnardo/PMC_Previsao_varejo/actions/workflows/testes.yml)
-[![fonte](https://github.com/IgorBusnardo/PMC_Previsao_varejo/actions/workflows/fonte.yml/badge.svg)](https://github.com/IgorBusnardo/PMC_Previsao_varejo/actions/workflows/fonte.yml)
+[![testes](https://github.com/IgorBusnardo/forecast-varejo-farmaceutico/actions/workflows/testes.yml/badge.svg)](https://github.com/IgorBusnardo/forecast-varejo-farmaceutico/actions/workflows/testes.yml)
+[![fonte](https://github.com/IgorBusnardo/forecast-varejo-farmaceutico/actions/workflows/fonte.yml/badge.svg)](https://github.com/IgorBusnardo/forecast-varejo-farmaceutico/actions/workflows/fonte.yml)
 
 Previsão do índice de volume de vendas do varejo farmacêutico brasileiro, a partir da **Pesquisa Mensal de Comércio do IBGE**. Carga incremental via API SIDRA, backtest com origem deslizante e comparação honesta contra baselines.
 
