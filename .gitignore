@@ -1,0 +1,11 @@
+# Artefatos gerados. Reproduziveis com `python run.py`.
+data/
+docs/*.png
+!docs/backtest.png
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/

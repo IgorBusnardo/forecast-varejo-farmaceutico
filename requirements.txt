@@ -1,0 +1,6 @@
+pandas>=2.0
+numpy>=1.26
+duckdb>=1.0
+lightgbm>=4.0
+matplotlib>=3.8
+pytest>=8.0

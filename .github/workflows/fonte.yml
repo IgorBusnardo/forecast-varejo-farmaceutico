@@ -1,0 +1,25 @@
+name: fonte
+
+# Canario da fonte externa. Confirma que a API SIDRA continua respondendo no
+# formato esperado. Falha aqui significa que o IBGE mudou algo -- nao que o
+# codigo quebrou.
+on:
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+jobs:
+  checar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: carga incremental contra a API real
+        run: python src/ingest.py
